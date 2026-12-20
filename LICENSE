@@ -1,13 +1,25 @@
-Copyright (c) 2026 ggllzz04. All rights reserved.
+MIT License with NonCommercial Restriction (MIT-NC)
 
-This is proprietary software distributed through a publicly accessible repository.
-Access to this repository does not grant a license to redistribute, sublicense,
-publish, or use its source code or binaries except as expressly authorized by
-the copyright holder in writing.
+Copyright (c) 2026 ggllzz04
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to use,
+copy, modify, merge, publish, and distribute copies of the Software for
+non-commercial purposes only, subject to the following conditions:
+
+1. The above copyright notice and this permission notice shall be included in
+   all copies or substantial portions of the Software.
+
+2. Commercial use of the Software is prohibited without prior written
+   permission from the copyright holder. "Commercial use" means any use
+   primarily intended for or directed toward commercial advantage or monetary
+   compensation, including selling the Software, offering it as part of a
+   paid product or service, or using it in a commercial product or service.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. TO THE MAXIMUM EXTENT
-PERMITTED BY APPLICABLE LAW, THE COPYRIGHT HOLDER SHALL NOT BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM OR IN CONNECTION WITH THE
-SOFTWARE OR ITS USE.
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
